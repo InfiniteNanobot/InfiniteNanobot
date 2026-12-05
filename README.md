@@ -27,7 +27,7 @@ I am a Site Reliability Engineer (SRE) with a strong background in backend engin
 Site Reliability Engineer（SRE）として、バックエンド開発、クラウドインフラ、エンジニアリングマネジメントに取り組んできました。堅牢なシステムや開発者向けプラットフォームの構築、ソフトウェアエンジニアリングと新しいAIツールの接点を探求することに関心があります。
 
 * 🤖 **Current Focus / 現在の関心:** Using AI coding agents in software development workflows and improving engineering productivity.<br>ソフトウェア開発のワークフローにAIコーディングエージェントを取り入れ、エンジニアリングの生産性を高めること。
-* 📐 **Academic Interests / 学術的な関心:** Arithmetic Geometry and Iwasawa Theory.<br>数論幾何学、岩澤理論。
+* 📐 **Academic Interests / 学術的な関心:** Arithmetic Geometry and Iwasawa Theory. Articles, research materials, and related code are hosted on [GitLab](https://gitlab.com/InfiniteNanobot), not in this GitHub account.<br>数論幾何学、岩澤理論に関心があります。数学に関する記事・研究資料・実装コードは、このGitHubアカウントではなく[GitLab](https://gitlab.com/InfiniteNanobot)にあります。
 * 🎭 **Beyond Code / コード以外の関心:** Mystery novels, immersive theater, and stage plays.<br>ミステリー小説、イマーシブシアター、舞台演劇。
 
 ---
